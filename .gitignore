@@ -1,0 +1,11 @@
+# 本地敏感文件(含真实 webhook key / 密码 / 人员),禁止上传
+rule.txt
+note.txt
+author_map.json
+release_notes.txt
+release/
+*.bin
+*.img
+*.binpkg
+*.elf
+*.xlsx

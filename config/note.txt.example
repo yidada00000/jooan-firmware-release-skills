@@ -1,0 +1,113 @@
+{
+  schema {
+    fgGTzZ {
+      title 版本号,
+      type text
+    },
+    fhMpKX {
+      title 提测时间,
+      type date_time
+    },
+    fVFHhF {
+      title 开发人员,
+      type user
+    },
+    fUhIqq {
+      title 修改内容,
+      type text
+    },
+    fnkDiG {
+      title 开发填写-影响范围-可自行添加,
+      type multiple_select,
+      enum [
+        SD卡录像,
+        智能录像,
+        4G配网,
+        WiFi配网,
+        音频,
+        对讲,
+        视频编码,
+        云存储,
+        算法报警功能,
+        弱网与断网,
+        产测工具,
+        图像,
+        夜视功能,
+        云台功能,
+        P2P协议,
+        MQTT协议,
+        OSD,
+        稳定性内存,
+        VMS,
+        深立产测,
+        OTA升级,
+        SD卡升级,
+        指示灯
+      ]
+    },
+    fyPpZd {
+      title 解决问题点,
+      type text
+    },
+    f1Bclj {
+      title 关注程度,
+      type single_select,
+      enum [
+        重点关注,
+        挂机关注,
+        常规关注
+      ]
+    },
+    fhrqy3 {
+      title 生效方式,
+      type single_select,
+      enum [
+        升级生效,
+        升级不生效,
+        恢复出厂有效
+      ]
+    },
+    fTdrAB {
+      title 开发小组长确认,
+      type user
+    }
+  },
+  add_records [
+    {
+      values {
+        fgGTzZ 测试文本,
+        fhMpKX 1735660800000,
+        fVFHhF [
+          {
+            user_id 
+          }
+        ],
+        fUhIqq 测试文本,
+        fnkDiG [
+          {
+            text SD卡录像
+          },
+          {
+            text 智能录像
+          }
+        ],
+        fyPpZd 测试文本,
+        f1Bclj [
+          {
+            text 重点关注
+          }
+        ],
+        fhrqy3 [
+          {
+            text 升级生效
+          }
+        ],
+        fTdrAB [
+          {
+            user_id 
+          }
+        ]
+      }
+    }
+  ]
+}
